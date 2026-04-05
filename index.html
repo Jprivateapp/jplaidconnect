@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlaidConnect — Personal Finance Aggregator</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+      --accent2: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 720px;
+      width: 100%;
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      background: var(--panel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+    p { color: var(--text); margin-bottom: 0.5rem; }
+    p.muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { margin-left: 1.25rem; color: var(--text); }
+    li { margin-bottom: 0.25rem; }
+    footer {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">J</div>
+    <h1>PlaidConnect</h1>
+    <p class="tagline">A personal finance transaction aggregator for household budget tracking.</p>
+
+    <div class="card">
+      <h2>What It Does</h2>
+      <p>PlaidConnect is a private, single-user tool that securely connects to the owner's own bank and credit card accounts via Plaid's API, retrieves transaction history, and consolidates it into a spreadsheet for personal budgeting and tax preparation.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data Handling</h2>
+      <ul>
+        <li>Used by a single individual for personal finance only.</li>
+        <li>Transaction data is stored locally on the owner's machine.</li>
+        <li>No data is shared with third parties, sold, or transmitted to external servers.</li>
+        <li>No user accounts, no sign-ups, no marketing.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Privacy</h2>
+      <p>This is a personal-use application. Access credentials are held only by the single owner of the installed software. Plaid's security and privacy standards govern all account connections. See <a href="https://plaid.com/legal/" target="_blank" rel="noopener">Plaid's privacy policy</a> for details on how financial data is handled in transit.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p class="muted">For questions about this application, contact the owner directly.</p>
+    </div>
+
+    <footer>
+      PlaidConnect &middot; Personal finance tool &middot; Not a commercial product
+    </footer>
+  </div>
+</body>
+</html>
